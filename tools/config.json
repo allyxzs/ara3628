@@ -1,0 +1,33 @@
+{
+ "n": 3628,
+ "name": "Rivers & Watersheds Elevation & Effort Estimator",
+ "function": "estimates effort for river reaches with a Naismith-style model: time, climb per km, effort score and energy",
+ "palette": "#60a5fa",
+ "layout": "dial",
+ "port": 36280,
+ "defaults": [
+  35.0,
+  220.0,
+  176,
+  8.0
+ ],
+ "result": [
+  7.46,
+  6.29,
+  42.0,
+  2665.0
+ ],
+ "inputs": [
+  "Distance (km, your number)",
+  "Total ascent (m)",
+  "Total descent (m)",
+  "Pack / load (kg)"
+ ],
+ "outputs": [
+  "Naismith-style time (hours)",
+  "Climb per km (m/km)",
+  "Effort score",
+  "Energy estimate (kcal)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 10 #60a5fa58 34 24 52 52 74 #60a5fa74 91 66 102 88 110\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M84 22 #60a5fa70 40 62 48 52 56\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"6\" opacity=\".65\"/></svg>"
+}
