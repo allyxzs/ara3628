@@ -1,0 +1,10 @@
+name: ara3628
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rivers & Watersheds Elevation & Effort Estimator — estimates effort for river reaches with a Naismith-style model: time, climb per km, effort score and energy (ARA 3628, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3628:
+    main: src/main.cr
